@@ -1,0 +1,146 @@
+{
+ "app": "webshop",
+ "charts": [
+  {
+   "chart_name": "Outgoing Bills (Sales Invoice)",
+   "label": "Last 7 Days Sales"
+  }
+ ],
+ "content": "[{\"id\":\"GhDNhsi2Te\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h2\\\">Welcome to the NextgenComfort Furniture Store</span>\",\"col\":12}},{\"id\":\"n8VZ6s3AAh\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Revenue\",\"col\":4}},{\"id\":\"1L1fyK9nt7\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Sales Invoice\",\"col\":4}},{\"id\":\"lTCm8sh-An\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Customer\",\"col\":4}},{\"id\":\"fJTMIRrjCo\",\"type\":\"paragraph\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Sales Graph</span>\",\"col\":12}},{\"id\":\"LvgajQoXWH\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Last 7 Days Sales\",\"col\":12}},{\"id\":\"gdZETIlCB8\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Recent Orders</span>\",\"col\":12}},{\"id\":\"-2zpOtqRpe\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sales Orders\",\"col\":3}},{\"id\":\"-yz2fhZRgY\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Delivery Note\",\"col\":3}},{\"id\":\"dOpP1Q3uoQ\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Recent Customer</span>\",\"col\":12}},{\"id\":\"dUQ02OtwxY\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Customer\",\"col\":3}},{\"id\":\"hHVAsQipSP\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Address\",\"col\":3}},{\"id\":\"r1KUd6nTnm\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Contact\",\"col\":3}},{\"id\":\"b9rEmxjZue\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Quick Actions</span>\",\"col\":12}},{\"id\":\"uocMKSgQH5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Product Brand\",\"col\":3}},{\"id\":\"0UaJz9xXrT\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Product Group\",\"col\":3}},{\"id\":\"kcnI7E2SKt\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Product\",\"col\":3}},{\"id\":\"gjvDM5A65h\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Product Price\",\"col\":3}},{\"id\":\"8kp5RHYGLw\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Inventory</span>\",\"col\":12}},{\"id\":\"ykQ6JqsI2k\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Stock Ledger\",\"col\":3}},{\"id\":\"ks_7AaIzY5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Bin\",\"col\":3}},{\"id\":\"lN39_9PMfS\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Stock Entry\",\"col\":3}}]",
+ "creation": "2026-04-30 11:05:08.153206",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "retail",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Webshop",
+ "link_type": "DocType",
+ "links": [],
+ "modified": "2026-05-01 23:05:05.431640",
+ "modified_by": "Administrator",
+ "module": "Webshop",
+ "name": "Webshop",
+ "number_cards": [
+  {
+   "label": "Revenue",
+   "number_card_name": "Annual Sales"
+  },
+  {
+   "label": "Sales Invoice",
+   "number_card_name": "Total Outgoing Bills"
+  },
+  {
+   "label": "Customer",
+   "number_card_name": "Active Customers"
+  }
+ ],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 11.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Sales Orders",
+   "link_to": "Sales Order",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Product Brand",
+   "link_to": "Brand",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Product Group",
+   "link_to": "Item Group",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Customer",
+   "link_to": "Customer",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Product",
+   "link_to": "Item",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Product Price",
+   "link_to": "Item Price",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Address",
+   "link_to": "Address",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Contact",
+   "link_to": "Contact",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Stock Ledger",
+   "link_to": "Stock Ledger Entry",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Delivery Note",
+   "link_to": "Delivery Note",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Bin",
+   "link_to": "Bin",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Stock Entry",
+   "link_to": "Stock Entry",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Webshop",
+ "type": "Workspace"
+}
